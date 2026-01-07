@@ -39,7 +39,7 @@ export default function Home() {
         <div className="hero-overlay"></div>
         <div className="hero-content">
           <h1 className="hero-title">Hot & Crispy Restaurant</h1>
-          <p className="hero-tagline">Crispy Bites, Unforgettable Nights</p>
+          <p className="hero-tagline">Inside Juicy, Outside Crispy</p>
           <div className="hero-cta">
             <a href="tel:+919876543210" className="btn btn-primary btn-lg">Order Now</a>
             <a href="#contact" className="btn btn-outline btn-lg">Book a Table</a>
@@ -58,7 +58,7 @@ export default function Home() {
           <div className="grid grid-2" style={{ alignItems: 'center', gap: 'var(--space-6)' }}>
             <div>
               <Image 
-                src="/gallery_restaurant_interior_1767797021159.png" 
+                src="/About.png" 
                 alt="Restaurant interior" 
                 width={600}
                 height={400}
@@ -389,38 +389,115 @@ export default function Home() {
             <h2 className="section-title">Gallery</h2>
             <p className="section-subtitle">A peek into our food and ambiance</p>
           </div>
-          <div className="gallery">
-            <div className="gallery-item scroll-reveal">
-              <Image src="/hero_crispy_food_1767796966834.png" alt="Crispy fried chicken platter" width={400} height={300} style={{ objectFit: 'cover' }} />
+        </div>
+        <div className="gallery">
+          <div className="gallery-track">
+            {/* First set of images */}
+            <div className="gallery-item">
+              <Image src="/images/gallery/1.png" alt="Delicious food presentation" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🍗</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_chicken_platter_1767796984659.png" alt="Chicken wings with sauces" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/2.png" alt="Restaurant specialty dish" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🍖</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_indian_cuisine_1767797001705.png" alt="Indian cuisine spread" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/3.png" alt="Crispy fried favorites" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🍛</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_restaurant_interior_1767797021159.png" alt="Restaurant interior" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/4.png" alt="Restaurant ambiance" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🏠</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_family_dining_1767797040078.png" alt="Family dining" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/5.png" alt="Hot and crispy menu items" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">👨‍👩‍👧‍👦</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_kids_menu_1767797065229.png" alt="Kids menu" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/6.png" alt="Fresh ingredients" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">👶</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_late_night_1767797082979.png" alt="Late night dining" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/7.png" alt="Signature dishes" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🌙</div>
             </div>
-            <div className="gallery-item scroll-reveal">
-              <Image src="/gallery_grilled_food_1767797101823.png" alt="Grilled kebabs" width={400} height={300} style={{ objectFit: 'cover' }} />
+            <div className="gallery-item">
+              <Image src="/images/gallery/8.png" alt="Grilled specialties" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">🔥</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/9.png" alt="Food platter" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">�</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/10.png" alt="Restaurant interior view" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">✨</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/11.png" alt="Tasty meal combo" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🍔</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/12.png" alt="Dining experience" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🎯</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/13.png" alt="Featured menu items" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">⭐</div>
+            </div>
+            
+            {/* Duplicate set for seamless loop */}
+            <div className="gallery-item">
+              <Image src="/images/gallery/1.png" alt="Delicious food presentation" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🍗</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/2.png" alt="Restaurant specialty dish" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">�</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/3.png" alt="Crispy fried favorites" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🍛</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/4.png" alt="Restaurant ambiance" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🏠</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/5.png" alt="Hot and crispy menu items" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">👨‍👩‍👧‍👦</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/6.png" alt="Fresh ingredients" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">👶</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/7.png" alt="Signature dishes" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🌙</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/8.png" alt="Grilled specialties" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🔥</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/9.png" alt="Food platter" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🍕</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/10.png" alt="Restaurant interior view" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">✨</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/11.png" alt="Tasty meal combo" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">�</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/12.png" alt="Dining experience" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">🎯</div>
+            </div>
+            <div className="gallery-item">
+              <Image src="/images/gallery/13.png" alt="Featured menu items" width={400} height={300} style={{ objectFit: 'cover' }} />
+              <div className="gallery-item-overlay">⭐</div>
             </div>
           </div>
         </div>
