@@ -15,6 +15,7 @@ export default function Home() {
               <li><a href="#menu" className="nav-link">Menu</a></li>
               <li><a href="#services" className="nav-link">Services</a></li>
               <li><a href="#gallery" className="nav-link">Gallery</a></li>
+              <li><a href="#reviews" className="nav-link">Reviews</a></li>
               <li><a href="#contact" className="nav-link">Contact</a></li>
             </ul>
             <button className="nav-toggle" id="navToggle" aria-label="Toggle navigation">
@@ -499,6 +500,156 @@ export default function Home() {
               <Image src="/images/gallery/13.png" alt="Featured menu items" width={400} height={300} style={{ objectFit: 'cover' }} />
               <div className="gallery-item-overlay">⭐</div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Customer Reviews */}
+      <section id="reviews" className="section">
+        <div className="container">
+          <div className="section-header">
+            <h2 className="section-title">What Our Customers Say</h2>
+            <p className="section-subtitle">Rated 4.8 ⭐ out of 5 based on 178 Google Reviews</p>
+          </div>
+
+          <div className="grid grid-3" style={{ gap: 'var(--space-4)' }}>
+            {/* Review 1 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Nijamuddin Molla</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>~1 year ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Best restaurant of Kishanganj, I tried 4 Pieces creamy chicken barrah and Pizza, Chicken was very tender and creamy, This Pizza&apos;s taste better than Pizza Hut or MacDonald pizza&quot;
+              </p>
+            </div>
+
+            {/* Review 2 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Taha Hussain</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>6 months ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Food was good and atmosphere is very well define&quot;
+              </p>
+            </div>
+
+            {/* Review 3 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Mayal Alam</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>1 year ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Sooooo yummyyyy.. Must visit restaurant for foodieeeee&quot;
+              </p>
+            </div>
+
+            {/* Review 4 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Watch guy</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>7 months ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Nice and polite staffs. Tasty food👍&quot;
+              </p>
+            </div>
+
+            {/* Review 5 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Shaukat Alam</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>3 months ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Everything is good and the taste of food is amazing.&quot;
+              </p>
+            </div>
+
+            {/* Review 6 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Afroz Alam</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>5 months ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;One of the best place for family and food is really delicious.&quot;
+              </p>
+            </div>
+
+            {/* Review 7 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Ejaz Alam</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>4 months ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;The food was amazing, and the service was top-notch. Highly recommended for pizza lovers.&quot;
+              </p>
+            </div>
+
+            {/* Review 8 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>Zahida Parveen</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>1 month ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Very nice restaurant with a great atmosphere for family dinners.&quot;
+              </p>
+            </div>
+
+            {/* Review 9 */}
+            <div className="card" style={{ padding: 'var(--space-4)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', marginBottom: 'var(--space-2)' }}>
+                <div style={{ flex: 1 }}>
+                  <h4 style={{ marginBottom: 'var(--space-1)', fontSize: 'var(--font-size-lg)' }}>AMZ EYE</h4>
+                  <div style={{ color: '#FFB800', fontSize: 'var(--font-size-lg)', marginBottom: 'var(--space-1)' }}>⭐⭐⭐⭐⭐</div>
+                  <p style={{ fontSize: 'var(--font-size-sm)', color: 'var(--color-gray)', marginBottom: '0' }}>3 weeks ago</p>
+                </div>
+              </div>
+              <p style={{ marginBottom: '0', lineHeight: '1.6' }}>
+                &quot;Good food, good life. A must visit in the area.&quot;
+              </p>
+            </div>
+          </div>
+
+          {/* Google Reviews Link */}
+          <div style={{ textAlign: 'center', marginTop: 'var(--space-6)' }}>
+            <a 
+              href="https://maps.app.goo.gl/REJmjDXfvyf4wDXR9" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="btn btn-primary btn-lg"
+            >
+              📝 Read All 178 Reviews on Google
+            </a>
           </div>
         </div>
       </section>
