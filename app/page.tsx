@@ -8,7 +8,9 @@ export default function Home() {
       <header className="header">
         <div className="container">
           <nav className="nav">
-            <div className="nav-logo">Hot & Crispy</div>
+            <div className="nav-logo">
+              <Image src="/images/H & C.png" alt="Logo" width={100} height={50} />
+            </div>
             <ul className="nav-menu" id="navMenu">
               <li><a href="#home" className="nav-link active">Home</a></li>
               <li><a href="#about" className="nav-link">About</a></li>
