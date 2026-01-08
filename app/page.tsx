@@ -61,7 +61,7 @@ export default function Home() {
           <div className="grid grid-2" style={{ alignItems: 'center', gap: 'var(--space-6)' }}>
             <div>
               <Image 
-                src="/about.png" 
+                src="/images/about.png" 
                 alt="Restaurant interior" 
                 width={600}
                 height={400}
